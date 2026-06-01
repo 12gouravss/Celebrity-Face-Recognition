@@ -1,5 +1,4 @@
-# Author: Prateek Mehta
-# Script to download images from google
+
 
 
 import time       #Importing the time library to check the time of code execution
@@ -8,17 +7,11 @@ import os
 import urllib2
 
 
-########### Edit From Here ###########
 
-#This list is used to search keywords. You can edit this list to search for google images of your choice. You can simply add and remove elements of the list.
 search_keyword = ['Tom Hanks']
 
 #This list is used to further add suffix to your search term. Each element of the list will help you download 100 images. First element is blank which denotes that no suffix is added to the search keyword of the above list. You can edit the list by adding/deleting elements from it.So if the first element of the search_keyword is 'Australia' and the second element of keywords is 'high resolution', then it will search for 'Australia High Resolution'
 keywords = [' face', ' side face', ' looking up', ' looking down', ' wearning glasses', ' happy face', ' nose', ' close up']
-
-########### End of Editing ###########
-
-
 
 
 #Downloading entire Web Document (Raw Page Content)
@@ -77,8 +70,7 @@ def _images_get_all_items(page):
             page = page[end_content:]
     return items
 
-
-############## Main Program ############
+#main program
 t0 = time.time()   #start the timer
 
 #Download Image Links
@@ -168,10 +160,7 @@ print("\n")
 print("Everything downloaded!")
 print("\n"+str(errorCount)+" ----> total Errors")
 
-#----End of the main program ----#
 
-
-# In[ ]:
 
 
 
